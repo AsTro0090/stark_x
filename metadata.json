@@ -1,0 +1,9 @@
+{
+  "name": "stark",
+  "description": "",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "prompt": ""
+}
